@@ -1,0 +1,25 @@
+{
+  "name": "@flagkit/db",
+  "version": "0.0.1",
+  "private": true,
+  "main": "index.ts",
+  "types": "index.ts",
+  "exports": {
+    ".": "./index.ts",
+    "./client": "./client.ts",
+    "./schema": "./schema.ts"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.9.0",
+    "drizzle-orm": "^0.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.35",
+    "drizzle-kit": "^0.20.0",
+    "typescript": "^5.0.0"
+  }
+}
