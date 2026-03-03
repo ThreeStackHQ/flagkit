@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #0a0a0b;
+    --surface: #111113;
+    --border: #1f1f23;
+    --muted: #71717a;
+    --fg: #fafafa;
+    --brand: #22c55e;
+  }
+}
+
+body {
+  @apply bg-zinc-950 text-zinc-100 antialiased;
+}
